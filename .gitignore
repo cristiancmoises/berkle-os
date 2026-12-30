@@ -1,0 +1,11 @@
+*.iso
+*.iso.part
+*.qcow2
+*.img
+*.log
+*.key
+*.pem
+.env
+.env.*
+result
+result-*
