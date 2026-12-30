@@ -23,3 +23,7 @@ Early development. The repository does not yet contain a released installation i
 The initial system configuration and installer qualification are under development. See [CONTRIBUTING.md](CONTRIBUTING.md) for the acceptance policy.
 
 Original project materials are licensed under GPL-3.0-or-later unless otherwise specified. Third-party components retain their respective free licenses. See [LICENSE](LICENSE).
+
+### Terminal identity
+
+The live candidate defaults to the display name **Berkle OS Gnu+Linux System** in Fastfetch and Pfetch, with the original Security Ops terminal art under [CC BY-SA 4.0](modules/berkle-os/terminal-art/ARTWORK-LICENSE.md). The wrappers report the actual running kernel and hardware. The native GNU-only ISO build and installed-system validation remain pending.

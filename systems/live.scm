@@ -6,7 +6,8 @@
              (gnu services ssh)
              (gnu services avahi)
              (srfi srfi-1)
-             (berkle-os packages linux))
+             (berkle-os packages linux)
+             (berkle-os packages fetch))
 
 (operating-system
   (inherit installation-os)
@@ -17,6 +18,8 @@
   (kernel berkle-linux-libre)
   ;; Restrict firmware to the pinned upstream GNU Guix default set.
   (firmware %base-firmware)
+  (packages (cons* berkle-fastfetch berkle-pfetch
+                   (operating-system-packages installation-os)))
   ;; The live guest has an empty local password.  Do not offer remote login
   ;; or mDNS service discovery from this initial installer image.
   (services (remove (lambda (service)

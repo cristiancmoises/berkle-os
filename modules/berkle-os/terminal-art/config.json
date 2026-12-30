@@ -1,0 +1,77 @@
+{
+  "logo": {
+    "type": "file",
+    "color": {
+      "1": "default"
+    },
+    "padding": {
+      "top": 1,
+      "left": 1,
+      "right": 3
+    }
+  },
+  "display": {
+    "separator": ": ",
+    "key": {
+      "width": 13
+    },
+    "color": "cyan"
+  },
+  "modules": [
+    {
+      "type": "title",
+      "format": "{1}@{2}",
+      "color": {
+        "user": "cyan",
+        "host": "cyan"
+      }
+    },
+    {
+      "type": "os",
+      "key": "OS",
+      "format": "Berkle OS Gnu+Linux System {arch}"
+    },
+    {
+      "type": "kernel",
+      "key": "Kernel",
+      "format": "{release}"
+    },
+    {
+      "type": "uptime",
+      "key": "Uptime"
+    },
+    {
+      "type": "cpu",
+      "key": "CPU",
+      "showPeCoreCount": true
+    },
+    {
+      "type": "gpu",
+      "key": "GPU"
+    },
+    {
+      "type": "memory",
+      "key": "Memory"
+    },
+    {
+      "type": "display",
+      "key": "Display"
+    },
+    {
+      "type": "de",
+      "key": "DE"
+    },
+    {
+      "type": "wm",
+      "key": "WM"
+    },
+    {
+      "type": "terminal",
+      "key": "Terminal"
+    },
+    {
+      "type": "shell",
+      "key": "Shell"
+    }
+  ]
+}

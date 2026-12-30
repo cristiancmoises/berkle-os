@@ -19,3 +19,7 @@ Em desenvolvimento inicial. Ainda não existe uma imagem de instalação publica
 - Documentar limitações de hardware e segurança com transparência.
 
 Materiais originais do projeto são licenciados sob GPL-3.0-or-later, salvo indicação em contrário. Componentes de terceiros mantêm suas respectivas licenças livres. Consulte [LICENSE](LICENSE) e [CONTRIBUTING.md](CONTRIBUTING.md).
+
+### Identidade no terminal
+
+O candidato live exibe por padrão **Berkle OS Gnu+Linux System** no Fastfetch e Pfetch, com a arte original da Security Ops sob [CC BY-SA 4.0](modules/berkle-os/terminal-art/ARTWORK-LICENSE.md). As ferramentas mostram o kernel e o hardware reais. Ainda faltam a build da ISO exclusivamente GNU Guix e a validação do sistema instalado.
