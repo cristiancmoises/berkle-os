@@ -1,0 +1,17 @@
+;; SPDX-License-Identifier: GPL-3.0-or-later
+(use-modules (guix channels))
+(define (require condition message)
+  (unless condition (error message)))
+(define channels (primitive-load "channels.scm"))
+(require (= 1 (length channels)) "expected exactly one channel")
+(define upstream (car channels))
+(require (eq? 'guix (channel-name upstream)) "unapproved channel")
+(require (equal? "https://git.guix.gnu.org/guix.git" (channel-url upstream))
+         "unexpected upstream")
+(require (equal? "6f2d8a702e3a8a3587ab33e751ed061bb99af3d4" (channel-commit upstream))
+         "unexpected Guix revision")
+(require (channel-introduction? (channel-introduction upstream)) "missing authentication introduction")
+(require (equal? "9edb3f66fd807b096b48283debdcddccfea34bad"
+                 (channel-introduction-first-signed-commit (channel-introduction upstream)))
+         "unexpected channel introduction")
+(display "BerkleOS channel policy PASS\n")
