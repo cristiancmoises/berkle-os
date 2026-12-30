@@ -27,3 +27,5 @@ Original project materials are licensed under GPL-3.0-or-later unless otherwise 
 ### Terminal identity
 
 The live candidate defaults to the display name **Berkle OS Gnu+Linux System** in Fastfetch and Pfetch, with the original Security Ops terminal art under [CC BY-SA 4.0](modules/berkle-os/terminal-art/ARTWORK-LICENSE.md). The wrappers report the actual running kernel and hardware. The native GNU-only ISO build and installed-system validation remain pending.
+
+Report suspected nonfree content through the [reporting and correction policy](CONTRIBUTING.md#reporting-nonfree-content).

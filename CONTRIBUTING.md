@@ -9,3 +9,23 @@ BerkleOS aims to follow the GNU Free System Distribution Guidelines.
 - Do not claim FSF endorsement before it is granted.
 
 Submit focused changes with evidence of tests and license review.
+
+## Reporting nonfree content
+
+Please report suspected nonfree software, firmware, functional data, fonts,
+guest images, package feeds, or recommendations through the
+[public issue tracker](https://codeberg.org/berkeley/berkle-os/issues).
+For sensitive details, use the maintainer address listed in the repository
+profile rather than posting private information in an issue.
+
+The maintainers will investigate reports promptly, record the affected
+artifact and source revision, and correct or remove nonfree content from
+the distribution before issuing affected release images. We will document
+the resolution and communicate it back to the GNU free-distribution review
+team when they raise an issue. A report or review is not an endorsement.
+
+Release acceptance includes the complete live and installed closure,
+sources and build-time dependencies, included artwork and fonts, default
+microVM images and firmware, enabled package catalogs, and user-facing
+browser/download behavior. A free license on a top-level package alone
+does not establish that these artifacts and recommendations are free.

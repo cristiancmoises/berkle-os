@@ -23,3 +23,5 @@ Materiais originais do projeto são licenciados sob GPL-3.0-or-later, salvo indi
 ### Identidade no terminal
 
 O candidato live exibe por padrão **Berkle OS Gnu+Linux System** no Fastfetch e Pfetch, com a arte original da Security Ops sob [CC BY-SA 4.0](modules/berkle-os/terminal-art/ARTWORK-LICENSE.md). As ferramentas mostram o kernel e o hardware reais. Ainda faltam a build da ISO exclusivamente GNU Guix e a validação do sistema instalado.
+
+Reporte possíveis conteúdos não livres pela [política de comunicação e correção](CONTRIBUTING.md#reporting-nonfree-content).
